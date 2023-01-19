@@ -2,6 +2,52 @@ wiki; Electroencephalography (EEG) is a method to record an electrogram of the e
 
 EEG measures voltage fluctuations resulting from ionic current within the neurons of the brain.[1] Clinically, EEG refers to the recording of the brain's spontaneous electrical activity over a period of time, as recorded from multiple electrodes placed on the scalp.[1] Diagnostic applications generally focus either on event-related potentials or on the spectral content of EEG. The former investigates potential fluctuations time locked to an event, such as 'stimulus onset' or 'button press'. The latter analyses the type of neural oscillations (popularly called "brain waves") that can be observed in EEG signals in the frequency domain.
 
+
+### low cost electrode cap with conductive gel. 
+https://shop.openbci.com/collections/frontpage/products/openbci-eeg-electrocap
+- Compatibility with all OpenBCI boards and standard touch-proof connectors
+- Compatibility with OpenBCI's FREE open-source software https://www.opensourceimaging.org/project/openbci/
+- Compatibility with most bioamplifiers vendors eg,
+1. TI
+2. Analog Devices
+3. Maxim Integrated
+4. NXP
+5. STMicroelectronics
+6. DIY low cost bioamplifiers using inexpensive op-amps, https://www.electrical4u.com/biological-amplifiers/
+- Electrodes located and labeled using the internationally recognized 10-20 system
+- Comes in two Ag-AgCl electrode variants, coated and sintered
+- The leads terminate in industry-standard 1.5mm Touch-Proof connectors and can be connected to the Cyton 8-channel or CytonDaisy 16-channel board with an electrode adapter
+
+##  what is the voltage of an eeg signal
+A typical adult human EEG signal is about 10 µV to 100 µV in amplitude when measured from the scalp. Since an EEG voltage signal represents a difference between the voltages at two electrodes, the display of the EEG for the reading encephalographer may be set up in one of several ways. What is a single amplitude of EEG?
+The amplitude of the EEG is about 100 µV when measured on the scalp, and about 1-2 mV when measured on the surface of the brain. The bandwidth of this signal is from under 1 Hz to about 50 Hz
+
+##  What is the signal amplitude range of EEG?
+The amplitude of the EEG pattern is the strength of the pattern in terms of microvolts of electrical energy. There are four basic EEG frequency patterns as follows: Beta (14-30 Hz), Alpha (8-13 Hz), Theta (4-7 Hz), and Delta (1-3 Hz). In general, the amplitude of the EEG increases as the frequency decreases.
+
+##  What are normal EEG waves?
+Most waves of 8 Hz and higher frequencies are normal findings in the EEG of an awake adult. Waves with a frequency of 7 Hz or less often are classified as abnormal in awake adults,
+
+##  What is the typical frequency range of standard EEG machines?
+from 0.1 Hz to 70 Hz
+
+##  What are the electrodes used for EEG?
+The four EEG Electrode Types
+- Traditional Wet Ag/AgCl Electrodes (Wet) ...
+- Active Dry Single Gold Pin-Based Electrodes (BP Gold) ...
+- Hybrid Dry Multiple Spikes-Based Electrodes (Quasar) ...
+- Passive Dry Solid-Gel Based Electrodes (BP Solid)
+
+
+
+
+
+
+
+
+
+
+
 ### electrical activity of the brain.
 
 1. The electrical activity of the brain is measured by electrodes placed on the scalp.
@@ -85,3 +131,24 @@ Marty is trying to explain to Doc that he is from the future and needs his help 
 
 
 (https://neuralink.com/), ultra high bandwidth brain-machine interfaces to connect humans and computers, using implantable brain–machine interfaces (BMIs). Their "neural lace is an ultra-thin mesh with a collection of electrodes capable of monitoring brain function and facilitating direct computing capabilities from thought. It is inserted through the skull using a tiny needle containing the rolled-up mesh which unravels spanning the brain." 
+
+
+
+### Iterate
+- connect to https://github.com/SteveJustin1963/tec-BRAIN
+- Cognitive links with other people, animals or the tec-Brain
+- https://github.com/SteveJustin1963/tec-Cogni-io
+
+
+### Ref
+- https://en.wikipedia.org/wiki/Electroencephalography
+- https://en.wikipedia.org/wiki/EEG_analysis
+- https://openbci.com/
+- https://www.facebook.com/xrobotsuk/
+- https://github.com/XRobots
+- https://www.google.com/search?q=electroencephalography+cct&rlz=1C1ASRM_enAU820AU820&sxsrf=ALiCzsYup1XPanZSB937hh1qu1h3LF_oLQ:1651719677581&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjk_Jmlr8f3AhXK6XMBHfBYDKcQ_AUoAXoECAEQAw&biw=1280&bih=587&dpr=1.5#imgrc=CUtdMCqcCt11OM
+- https://www.youtube.com/watch?v=TMeJyrPmwwM
+- 
+
+
+
